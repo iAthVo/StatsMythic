@@ -3,6 +3,11 @@
 Versionado `X.Y.Z`: X = cambios grandes, Y = nuevas capacidades o ajustes
 visuales, Z = correcciones menores.
 
+## 2.0.3
+
+- **Compatibilidad actualizada al parche 12.1.7** — antes estaba marcada
+  para 12.1.5.
+
 ## 2.0.2
 
 - **Compatibilidad actualizada al parche 12.1.5** (y declarada también para
